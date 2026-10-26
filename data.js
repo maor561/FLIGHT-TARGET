@@ -4,7 +4,7 @@
 // ============================================================
 
 const lastUpdated = {
-    timestamp: "2026-10-23T09:00:00.000Z",
+    timestamp: "2026-10-26T09:00:00.000Z",
     source: "Latest Git Commit",
     version: "1.2.0"
 };
@@ -2043,6 +2043,78 @@ const flights = [
         source: "koobit.com/hapoel-tel-aviv-vs-anadolu-efes-e222172 (28 Oct 2026, Arena 8888 Sofia) / statsniper.com/leagues/euroleague/game/2026/78 (Anadolu Efes at Hapoel Tel Aviv, 28.10.2026) / euroleaguebasketball.net – Hapoel's bold EuroLeague gamble (Sofia base)",
         imageUrl: "https://images.pexels.com/photos/32965264/pexels-photo-32965264.jpeg?auto=compress&cs=tinysrgb&h=350",
         createdAt: "2026-10-23T09:00:00Z",
+        isNew: true
+    },
+    {
+        id: "B035",
+        category: "basketball",
+        title: "מכבי ת\"א כדורסל | יורוליג – משחק בית בלימסול מול פריז",
+        mission: "Maccabi Tel Aviv EuroLeague 2026/27 Round 9 Home Game vs Paris Basketball – Limassol, Cyprus",
+        background: "מכבי תל אביב מארחת את פריז במחזור התשיעי של יורוליג 2026/27, ביום חמישי, 29 באוקטובר 2026, באולם ספירוס קיפריאנו בלימסול – הבית האירופי החדש של הקבוצה בקפריסין. זהו שבוע כפול: יומיים קודם לכן (27 באוקטובר) מכבי משחקת בחוץ מול הכוכב האדום בבלגרד, ולכן סביר שהקבוצה תטוס מבלגרד ישירות לקפריסין. לימסול אין נמל תעופה אזרחי, ולכן היעד על המפה הוא לרנקה. נקודת היציאה, מועד הטיסה וחברת התעופה לא פורסמו – המסלול והתאריך כאן הם הערכה (יום לפני המשחק).",
+        route: "LYBE -> LCLK",
+        dest_icao: "LCLK",
+        date: "2026-10-28",
+        time: "12:00",
+        airline: "טרם פורסם",
+        aircraft: "",
+        icon: "🏀",
+        source: "sports.walla.co.il/item/3856966 (Round 9: Paris home, 29.10.26) / cyprus-mail.com/2026/10/07/israels-maccabi-tel-aviv-to-play-euroleague-basketball-games-in-cyprus (Paris game in Limassol, 29 Oct) / en.protothema.gr/2026/10/07/cyprus-becomes-maccabi-tel-avivs-european-home",
+        imageUrl: "https://images.pexels.com/photos/31177167/pexels-photo-31177167.jpeg?auto=compress&cs=tinysrgb&h=350",
+        createdAt: "2026-10-26T09:00:00Z",
+        isNew: true
+    },
+    {
+        id: "B036",
+        category: "basketball",
+        title: "הפועל תל אביב כדורסל | יורוליג – משחק חוץ מול דובאי",
+        mission: "Hapoel IBI Tel Aviv EuroLeague 2026/27 Round 9 Away Game vs Dubai Basketball – Dubai, UAE",
+        background: "הפועל תל אביב יוצאת למשחק חוץ מול דובאי במחזור התשיעי של יורוליג 2026/27. המשחק ייערך ביום שישי, 30 באוקטובר 2026, בשעה 20:00 שעון מקומי בקוקה-קולה ארנה בדובאי. זהו שבוע כפול: יומיים קודם לכן (28 באוקטובר) הקבוצה מארחת את אנדולו אפס בסופיה, ולכן סביר שתטוס מסופיה ישירות לדובאי. נקודת היציאה, מועד הטיסה וחברת התעופה לא פורסמו – המסלול והתאריך כאן הם הערכה (יום לפני המשחק).",
+        route: "LBSF -> OMDB",
+        dest_icao: "OMDB",
+        date: "2026-10-29",
+        time: "12:00",
+        airline: "טרם פורסם",
+        aircraft: "",
+        icon: "🏀",
+        source: "sports.walla.co.il/item/3856966 (Round 9: Dubai away, 30.10.26) / ticket-compare.com/fixtures/bc-dubai-vs-hapoel-tel-aviv-tickets (Fri 30 Oct 2026, 20:00, Coca-Cola Arena, Round 9) / karlobag.eu – Dubai vs Hapoel Tel Aviv",
+        imageUrl: "https://images.pexels.com/photos/39140552/pexels-photo-39140552.jpeg?auto=compress&cs=tinysrgb&h=350",
+        createdAt: "2026-10-26T09:00:00Z",
+        isNew: true
+    },
+    {
+        id: "B037",
+        category: "basketball",
+        title: "הפועל תל אביב כדורסל | יורוליג – משחק בית בסופיה מול ברצלונה",
+        mission: "Hapoel IBI Tel Aviv EuroLeague 2026/27 Round 10 Home Game vs FC Barcelona – Sofia, Bulgaria",
+        background: "הפועל תל אביב מארחת את ברצלונה במחזור העשירי של יורוליג 2026/27, ביום חמישי, 5 בנובמבר 2026, בארנה סופיה שבבולגריה – שם הקבוצה מארחת העונה את משחקי הבית האירופיים שלה בשל המצב הביטחוני. שבוע לאחר מכן (12 בנובמבר) צפוי דרבי תל אביב הראשון של העונה מול מכבי. מועד הטיסה, נקודת היציאה וחברת התעופה לא פורסמו – התאריך כאן הוא הערכה (יום לפני המשחק).",
+        route: "LLBG -> LBSF",
+        dest_icao: "LBSF",
+        date: "2026-11-04",
+        time: "09:00",
+        airline: "טרם פורסם",
+        aircraft: "",
+        icon: "🏀",
+        source: "sports.walla.co.il/item/3856966 (Round 10: Barcelona home, 05.11.26) / ticket-compare.com/fix/hapoel-tel-aviv-vs-fc-barcelona-lassa-tickets (05 Nov 2026, Arena Sofia) / eurohoops.net/en/euroleague/1992599 – Hapoel Tel Aviv to begin the season in Sofia",
+        imageUrl: "https://images.pexels.com/photos/11686210/pexels-photo-11686210.jpeg?auto=compress&cs=tinysrgb&h=350",
+        createdAt: "2026-10-26T09:00:00Z",
+        isNew: true
+    },
+    {
+        id: "B038",
+        category: "basketball",
+        title: "מכבי ת\"א כדורסל | יורוליג – משחק חוץ מול פרטיזן בבלגרד",
+        mission: "Maccabi Tel Aviv EuroLeague 2026/27 Round 10 Away Game vs Partizan Mozzart Bet – Belgrade, Serbia",
+        background: "מכבי תל אביב יוצאת למשחק חוץ מול פרטיזן בלגרד במחזור העשירי של יורוליג 2026/27. המשחק ייערך ביום שישי, 6 בנובמבר 2026, בשעה 20:45 שעון מקומי בבלגרד ארנה. זו הפעם השנייה בתוך עשרה ימים שמכבי מגיעה לבלגרד, העיר שאירחה את משחקי הבית שלה עד המעבר ללימסול. מועד הטיסה, נקודת היציאה וחברת התעופה לא פורסמו – התאריך כאן הוא הערכה (יום לפני המשחק).",
+        route: "LLBG -> LYBE",
+        dest_icao: "LYBE",
+        date: "2026-11-05",
+        time: "09:00",
+        airline: "טרם פורסם",
+        aircraft: "",
+        icon: "🏀",
+        source: "sports.walla.co.il/item/3856966 (Round 10: Partizan away, 06.11.26) / ticket-compare.com/basketball/euroleague/kk-partizan-vs-maccabi-tel-aviv-6-nov-2026 (Fri 6 Nov 2026, Round 10) / karlobag.eu – Partizan vs Maccabi Tel Aviv",
+        imageUrl: "https://images.pexels.com/photos/30555514/pexels-photo-30555514.jpeg?auto=compress&cs=tinysrgb&h=350",
+        createdAt: "2026-10-26T09:00:00Z",
         isNew: true
     }
 ];
