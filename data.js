@@ -1295,7 +1295,7 @@ const flights = [
         title: "Tel Aviv Overload | אירוע VATIL – נתב\"ג",
         mission: "VATIL Tel-Aviv Overload Event – Full ATC at LLBG Ben Gurion",
         background: "ארגון VATIL (VATSIM Israel) מארגן את אירוע ה-Tel Aviv Overload ביום שישי, 19 ביוני 2026, בין השעות 11:00–15:00 UTC. האירוע מציע כיסוי ATC מלא בנמל תעופה בן-גוריון (LLBG) – גישות, מגדל ועמדת קרקע מאוישות לאורך כל האירוע. הטייסים הווירטואליים מוזמנים לטוס לתל אביב ממרחק, תוך חוויית שמיים עמוסים ובקרת תעופה אמיתית. האירוע הוא חלק מסדרת 'Overload' שמארגנת VATIL מספר פעמים בשנה – טיסות בחופש יחסי של יעד וסוג מטוס, תוך חוויה מציאותית של הפעלה בנמל תעופה ישראלי שוקק. נתב\"ג (LLBG) הוא נמל התעופה הבינלאומי הראשי של ישראל ומרכז פעילות VATIL.",
-        route: "XXXX -> LLBG",
+        route: "",
         dest_icao: "LLBG",
         date: "2026-06-19",
         time: "11:00",
