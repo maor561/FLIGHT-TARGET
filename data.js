@@ -4,7 +4,7 @@
 // ============================================================
 
 const lastUpdated = {
-    timestamp: "2026-10-26T09:00:00.000Z",
+    timestamp: "2026-12-14T17:00:00.000Z",
     source: "Latest Git Commit",
     version: "1.2.0"
 };
@@ -246,7 +246,8 @@ const destinations = {
     "LEBG": { name: "Burgos", coords: [42.3575, -3.6136] },
     "EDDL": { name: "Düsseldorf", coords: [51.2895, 6.7668] },
     "RJAA": { name: "Tokyo Narita", coords: [35.7647, 140.3864] },
-    "EDDK": { name: "Cologne Bonn", coords: [50.8658, 7.1428] }
+    "EDDK": { name: "Cologne Bonn", coords: [50.8658, 7.1428] },
+    "KATL": { name: "Atlanta", coords: [33.6407, -84.4277] }
 };
 
 // Airline branding for the boarding-pass cards (index.html).
@@ -259,7 +260,8 @@ const airlineBrands = [
     { match: "Turkish", color: "#c8102e", code: "TK", logo: "https://pics.avs.io/200/80/TK@2x.png" },
     { match: "אזרבייג", color: "#007a87", code: "J2", logo: "https://pics.avs.io/200/80/J2@2x.png" },
     { match: "VATIL", color: "#1f7a45", code: "VATIL", logo: "logo2.jpg" },
-    { match: "דוקטור סימולטור", color: "#c2185b", code: "DS", logo: "logo1.png" }
+    { match: "דוקטור סימולטור", color: "#c2185b", code: "DS", logo: "logo1.png" },
+    { match: "Delta", color: "#003366", code: "DL", logo: "https://pics.avs.io/200/80/DL@2x.png" }
 ];
 
 const flights = [
@@ -2187,6 +2189,42 @@ const flights = [
         source: "eurohoops.net/en/euroleague/2035033 – Fenerbahce set to face Maccabi and Hapoel at Munich (Round 18, Thu 17 Dec, BMW Arena) / ticket-compare.com/basketball/euroleague/fenerbahce-sk-beko-vs-maccabi-tel-aviv-17-dec-2026",
         imageUrl: "https://images.pexels.com/photos/28720795/pexels-photo-28720795.jpeg?auto=compress&cs=tinysrgb&h=350",
         createdAt: "2026-11-29T09:00:00Z",
+        isNew: true
+    },
+    {
+        id: "V004",
+        category: "vatil",
+        title: "Tel Aviv > Beograd: Winter Shuttle | אירוע VATIL – בלגרד",
+        mission: "VATIL & VATSIM Europe Tel Aviv (LLBG) to Belgrade (LYBE) Winter Shuttle Event",
+        background: "VATIL (VATSIM Israel) יחד עם חטיבת VATSIM אירופה מזמינים טייסים וירטואליים לאירוע טווח-בינוני מתל אביב לבלגרד, סרביה, בשבת 19 בדצמבר 2026. האירוע יתקיים בין 11:00 ל-17:00 UTC (13:00–19:00 שעון ישראל), במסלול מעל הים התיכון והבלקן, עם כיסוי ATC מקצועי ומלא בשתי המדינות. מסלול מומלץ: SUVAS N128 OTHON VAXOS UN128 RDS UL609 MES MAKED RAXAD VAGEN GAZON.",
+        route: "LLBG -> LYBE",
+        dest_icao: "LYBE",
+        date: "2026-12-19",
+        time: "13:00",
+        airline: "VATIL / Various Virtual Airlines",
+        aircraft: "Various (simulator)",
+        icon: "🎮",
+        source: "https://my.vatsim.net/events/tel-aviv-beograd-winter-shuttle",
+        imageUrl: "https://vatsim-my.nyc3.digitaloceanspaces.com/events/CRESys2xZunuTW8KG2zXY8IuomMt46M6Xq7vTlYN.jpg",
+        createdAt: "2026-12-14T17:00:00Z",
+        isNew: true
+    },
+    {
+        id: "D015",
+        category: "business",
+        title: "דלתא חוזרת לאטלנטה | חידוש הקו הישיר תל אביב–אטלנטה",
+        mission: "Delta Air Lines resumes nonstop Tel Aviv – Atlanta service (first TLV–ATL departure since the pause)",
+        background: "דלתא איירליינס מחדשת את הקו הישיר בין אטלנטה לתל אביב, אחרי שההשעיה של הקו הוארכה עד 18 בדצמבר 2026. הטיסה הראשונה מאטלנטה ממריאה ב-19 בדצמבר, והטיסה הראשונה מנתב\"ג לאטלנטה יוצאת ב-20 בדצמבר, בשלוש טיסות שבועיות. במקביל דלתא מוסיפה טיסה יומית שנייה לניו יורק. שעת ההמראה המדויקת לא פורסמה במקורות – השעה כאן משוערת. סוג המטוס לפי הודעת דלתא: איירבוס A350-900.",
+        route: "LLBG -> KATL",
+        dest_icao: "KATL",
+        date: "2026-12-20",
+        time: "12:40",
+        airline: "Delta Air Lines",
+        aircraft: "Airbus A350-900",
+        icon: "💼",
+        source: "ynetnews.com/article/rjomp7v17l (Atlanta–Tel Aviv returns Dec 19, first TLV departure Dec 20) / israelhayom.com/2026/11/25/delta-air-lines-atlanta-tel-aviv-flights-second-daily-new-york-flight / news.delta.com (A350-900) / atlantanewsfirst.com 2026-05-27 (pause through Dec 18)",
+        imageUrl: "https://images.pexels.com/photos/33133729/pexels-photo-33133729.jpeg?auto=compress&cs=tinysrgb&h=350",
+        createdAt: "2026-12-14T17:00:00Z",
         isNew: true
     }
 ];
