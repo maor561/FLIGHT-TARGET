@@ -4,7 +4,7 @@
 // ============================================================
 
 const lastUpdated = {
-    timestamp: "2026-12-14T17:00:00.000Z",
+    timestamp: "2026-12-19T19:30:00.000Z",
     source: "Latest Git Commit",
     version: "1.2.0"
 };
@@ -247,7 +247,9 @@ const destinations = {
     "EDDL": { name: "Düsseldorf", coords: [51.2895, 6.7668] },
     "RJAA": { name: "Tokyo Narita", coords: [35.7647, 140.3864] },
     "EDDK": { name: "Cologne Bonn", coords: [50.8658, 7.1428] },
-    "KATL": { name: "Atlanta", coords: [33.6407, -84.4277] }
+    "KATL": { name: "Atlanta", coords: [33.6407, -84.4277] },
+    "EVRA": { name: "Riga", coords: [56.9236, 23.9711] },
+    "KPBI": { name: "West Palm Beach", coords: [26.6832, -80.0956] }
 };
 
 // Airline branding for the boarding-pass cards (index.html).
@@ -261,7 +263,8 @@ const airlineBrands = [
     { match: "אזרבייג", color: "#007a87", code: "J2", logo: "https://pics.avs.io/200/80/J2@2x.png" },
     { match: "VATIL", color: "#1f7a45", code: "VATIL", logo: "logo2.jpg" },
     { match: "דוקטור סימולטור", color: "#c2185b", code: "DS", logo: "logo1.png" },
-    { match: "Delta", color: "#003366", code: "DL", logo: "https://pics.avs.io/200/80/DL@2x.png" }
+    { match: "Delta", color: "#003366", code: "DL", logo: "https://pics.avs.io/200/80/DL@2x.png" },
+    { match: "כנף ציון", color: "#0038b8", code: "IAF", logo: "" }
 ];
 
 const flights = [
@@ -2225,6 +2228,60 @@ const flights = [
         source: "ynetnews.com/article/rjomp7v17l (Atlanta–Tel Aviv returns Dec 19, first TLV departure Dec 20) / israelhayom.com/2026/11/25/delta-air-lines-atlanta-tel-aviv-flights-second-daily-new-york-flight / news.delta.com (A350-900) / atlantanewsfirst.com 2026-05-27 (pause through Dec 18)",
         imageUrl: "https://images.pexels.com/photos/33133729/pexels-photo-33133729.jpeg?auto=compress&cs=tinysrgb&h=350",
         createdAt: "2026-12-14T17:00:00Z",
+        isNew: true
+    },
+    {
+        id: "D016",
+        category: "diplomatic",
+        title: "ראש הממשלה איזנקוט לפגישה עם טראמפ | ביקור בזק במאר-א-לאגו",
+        mission: "PM Gadi Eisenkot flies on Wing of Zion to Florida for his first meeting with President Trump at Mar-a-Lago",
+        background: "ראש הממשלה גדי איזנקוט טס במטוס \"כנף ציון\" לפלורידה לפגישת היכרות ועבודה עם הנשיא טראמפ באחוזת מאר-א-לאגו. לפי לשכת ראש הממשלה הפגישה תתקיים ביום שלישי, 22 בדצמבר, בשעה 23:00 שעון ישראל (16:00 שעון פלורידה), ואיזנקוט ישוב לישראל מייד בתום הפגישה בלי ללון בארה\"ב. על הפרק: איראן, עזה, הסכמי אברהם וההסדר עם סעודיה. זו טיסתו הרשמית הראשונה בכנף ציון. שעת ההמראה לא פורסמה – השעה כאן משוערת; נמל היעד (פאלם ביץ') מוסק ממיקום הפגישה.",
+        route: "LLBG -> KPBI",
+        dest_icao: "KPBI",
+        date: "2026-12-22",
+        time: "08:00",
+        airline: "כנף ציון (חיל האוויר)",
+        aircraft: "",
+        icon: "🏛️",
+        source: "ynet.co.il/news/article/b1ajii3eml (עם כנף ציון לפלורידה) / haaretz.co.il 2026-12-17 (פגישה בשלישי, חזרה מיידית) / israelhayom.co.il/news/geopolitics/article/22086138 / emess.co.il/radio/1984271 (23:00 שעון ישראל)",
+        imageUrl: "https://images.pexels.com/photos/6949994/pexels-photo-6949994.jpeg?auto=compress&cs=tinysrgb&h=350",
+        createdAt: "2026-12-19T19:30:00Z",
+        isNew: true
+    },
+    {
+        id: "B043",
+        category: "basketball",
+        title: "מכבי ת\"א כדורסל | יורוליג – מול אנדולו אפס בבלגרד",
+        mission: "Maccabi Rapyd Tel Aviv to Belgrade for its EuroLeague Round 19 'home' game vs Anadolu Efes (moved from Limassol)",
+        background: "היורוליג העבירה את משחק המחזור ה-19 של מכבי תל אביב מול אנדולו אפס איסטנבול מלימסול שבקפריסין לבלגרד. המשחק ייערך ביום רביעי, 23 בדצמבר, ב-20:05 שעון מקומי באולם אלכסנדר ניקוליץ' (21:05 שעון ישראל). ההעברה אושרה גם על ידי מכבי ואפס. הקבוצה טסה בדרך כלל יום לפני המשחק – תאריך הטיסה משוער. בלוח נתב\"ג מופיעה טיסת אל על LY5195 לבלגרד ב-21.12, אך לא נמצא מקור שמאשר שהקבוצה עליה, ולכן המפעיל טרם פורסם.",
+        route: "LLBG -> LYBE",
+        dest_icao: "LYBE",
+        date: "2026-12-22",
+        time: "09:00",
+        airline: "טרם פורסם",
+        aircraft: "",
+        icon: "🏀",
+        source: "eurohoops.net/en/euroleague/2050699 (EuroLeague press release: Round 19, Dec 23, 20:05, Aleksandar Nikolic Arena) / euroleaguebasketball.net Maccabi games page (Anadolu Efes, 23 Dec)",
+        imageUrl: "https://images.pexels.com/photos/41169639/pexels-photo-41169639.jpeg?auto=compress&cs=tinysrgb&h=350",
+        createdAt: "2026-12-19T19:30:00Z",
+        isNew: true
+    },
+    {
+        id: "B044",
+        category: "basketball",
+        title: "הפועל ירושלים כדורסל | יורוקאפ – משחק חוץ מול ריגה זלי",
+        mission: "Hapoel Midtown Jerusalem EuroCup Group A away game vs Riga Zelli in Riga",
+        background: "הפועל ירושלים, המובילה את בית A ביורוקאפ עם מאזן 10-0, מתארחת אצל ריגה זלי הלטבית במחזור ה-11 של שלב הבתים. לפי מרכז המשחקים הרשמי של היורוקאפ המשחק ייערך ביום רביעי, 23 בדצמבר 2026, בשעה 17:00 (שעון מרכז אירופה). בפגישה הראשונה, באוקטובר, ניצחה ירושלים 100:64. לוח המשחקים באתר המועדון מציג תאריך אחר (27.12) – יש לבדוק עדכון. תאריך הטיסה משוער (יום לפני המשחק).",
+        route: "LLBG -> EVRA",
+        dest_icao: "EVRA",
+        date: "2026-12-22",
+        time: "09:00",
+        airline: "טרם פורסם",
+        aircraft: "",
+        icon: "🏀",
+        source: "euroleaguebasketball.net/en/eurocup/game-center/2026-27/riga-zelli-hapoel-midtown-jerusalem/U2026/164 / basketnews.com Riga Zelli schedule / sportschau.de EuroCup Gruppe A 23.12.2026",
+        imageUrl: "https://images.pexels.com/photos/30555530/pexels-photo-30555530.jpeg?auto=compress&cs=tinysrgb&h=350",
+        createdAt: "2026-12-19T19:30:00Z",
         isNew: true
     }
 ];
