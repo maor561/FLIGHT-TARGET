@@ -268,7 +268,7 @@ const airlineBrands = [
     { match: "VATIL", color: "#1f7a45", code: "VATIL", logo: "logo2.jpg" },
     { match: "דוקטור סימולטור", color: "#c2185b", code: "DS", logo: "logo1.png" },
     { match: "Delta", color: "#001e3c", code: "DL", logo: "https://pics.avs.io/200/80/DL@2x.png" },
-    { match: "כנף ציון", color: "#0038b8", code: "IAF", logo: "iaf-roundel.svg" },
+    { match: "כנף ציון", color: "#0038b8", code: "IAF", logo: "emblem-israel.svg" },
     { match: "flydubai", color: "#2f67aa", code: "FZ", logo: "https://pics.avs.io/200/80/FZ@2x.png" },
     { match: "Wizz Air", color: "#c6007e", code: "W6", logo: "https://pics.avs.io/200/80/W6@2x.png" },
     { match: "Brussels Airlines", color: "#e5002b", code: "SN", logo: "https://pics.avs.io/200/80/SN@2x.png" }
