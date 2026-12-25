@@ -28,7 +28,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:"Rubik","Segoe U
 button,select{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:2px solid var(--hi);outline-offset:2px}
-.pad{padding-inline:max(20px,calc((100vw - 1180px)/2))}
+.pad{padding-inline:max(20px,calc((100vw - 1400px)/2))}
 
 /* nav */
 .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:6px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:900}
@@ -86,7 +86,7 @@ select.chip{border-radius:10px;appearance:auto}
 .dayflag{font-size:13.5px;color:var(--hi);background:var(--soft);border:0;border-radius:99px;padding:5px 14px}
 
 .body{display:grid;grid-template-columns:1fr 300px;gap:28px;align-items:start}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.g2{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(460px,100%),1fr));gap:20px}
 .empty{grid-column:1/-1;background:var(--panel);border:1px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--dim)}
 .rail{display:flex;flex-direction:column;gap:20px;position:sticky;top:76px}
 .pn{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
@@ -125,7 +125,7 @@ select.chip{border-radius:10px;appearance:auto}
 .tk-b{padding:12px 16px 16px;display:flex;flex-direction:column;gap:14px;flex:1}
 .tk-t{font-weight:700;font-size:15.5px;line-height:1.3}
 .nw{display:inline-block;margin-inline-start:8px;padding:0 7px;border-radius:4px;font-size:11px;font-weight:700;background:var(--soft);color:var(--hi);vertical-align:middle}
-.tk-r{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;direction:ltr}
+.tk-r{display:grid;grid-template-columns:minmax(0,auto) minmax(34px,1fr) minmax(0,auto);align-items:center;gap:12px;direction:ltr}
 .tk-r b{display:block;font-family:var(--mono);font-weight:600;font-size:25px;line-height:1}
 .tk-r span{display:block;font-size:12px;color:var(--dim);margin-top:3px}
 .tk-r div:last-child{text-align:right}
@@ -203,7 +203,6 @@ section{scroll-margin-top:64px}
   .nav-links{display:none}
 }
 @media (max-width:620px){
-  .g2{grid-template-columns:1fr}
   .tk,.tk.big{grid-template-columns:50px 1fr 92px}
   .al-logo,.tk.big .al-logo{width:40px}
   .tk.big .wm{font-size:74px;right:100px;top:30px}
@@ -213,6 +212,16 @@ section{scroll-margin-top:64px}
   .atc{grid-template-columns:1fr 1fr}
   .facts{grid-template-columns:1fr 1fr}
   .icons .pill span{display:none}
+  .tk,.tk.big{grid-template-columns:44px 1fr 80px}
+  .al-logo,.tk.big .al-logo{width:36px;padding:3px}
+  .tk-h,.tk.big .tk-h{padding:10px 12px 0}
+  .tk-b,.tk.big .tk-b{padding:10px 12px 14px}
+  .tk-s{padding:12px 7px}
+  .tk .tk-r{gap:6px}
+  .tk .tk-r b{font-size:20px}
+  .tk.big .tk-r b{font-size:22px}
+  .tk .wm,.tk.big .wm{font-size:54px;right:88px}
+  .cd b{font-size:34px}
 }
 </style>
 </head>
