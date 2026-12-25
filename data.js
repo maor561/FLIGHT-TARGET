@@ -4,7 +4,7 @@
 // ============================================================
 
 const lastUpdated = {
-    timestamp: "2026-12-25T09:00:00.000Z",
+    timestamp: "2026-12-25T15:35:00.000Z",
     source: "Latest Git Commit",
     version: "1.2.0"
 };
@@ -253,7 +253,10 @@ const destinations = {
     "LGTS": { name: "Thessaloniki", coords: [40.5197, 22.9709] },
     "EGHH": { name: "Bournemouth", coords: [50.78, -1.8425] },
     "GMMX": { name: "Marrakesh", coords: [31.6069, -8.0364] },
-    "EYVI": { name: "Vilnius", coords: [54.6369, 25.2878] }
+    "EYVI": { name: "Vilnius", coords: [54.6369, 25.2878] },
+    "LDSP": { name: "Split", coords: [43.5389, 16.2980] },
+    "LDZA": { name: "Zagreb", coords: [45.7429, 16.0688] },
+    "EPGD": { name: "Gdańsk", coords: [54.3776, 18.4662] }
 };
 
 // Airline branding for the boarding-pass cards (index.html).
@@ -2705,6 +2708,80 @@ const flights = [
         source: "aeroroutes.com/eng/261204-izfeb27mnl / jpost.com/business-and-innovation/article-917178",
         imageUrl: "https://images.pexels.com/photos/210367/pexels-photo-210367.jpeg?auto=compress&cs=tinysrgb&h=350",
         createdAt: "2026-12-25T09:00:00Z",
+        isNew: true
+    },
+    {
+        id: "S025",
+        category: "sports-other",
+        title: "הפועל מטה אשר עכו כדורעף | גביע האתגר – קאשטלה, קרואטיה",
+        mission: "Hapoel Mate-Asher Akko men's volleyball to Croatia for both CEV Challenge Cup 16th Finals legs vs Ribola Kaštela",
+        background: "הפועל מטה אשר עכו פוגשת את ריבולה קאשטלה הקרואטית בשלב 32 האחרונות של גביע האתגר בכדורעף. לפי לוח המשחקים, שני המשחקים ייערכו באולם סוקולנה בקאשטל סוצ'ורץ, הסמוכה לספליט: ב-6 וב-7 בינואר 2027, שניהם ב-19:00 שעון ישראל. הקבוצה העפילה אחרי ניצחון על מורסה אוסייק. מועד הטיסה משוער – יום לפני המשחק הראשון. שעת ההמראה לא פורסמה – השעה כאן משוערת. נמל היעד (ספליט) הוסק ממיקום האולם.",
+        route: "LLBG -> LDSP",
+        dest_icao: "LDSP",
+        date: "2027-01-05",
+        time: "09:00",
+        airline: "טרם פורסם",
+        aircraft: "",
+        icon: "🏐",
+        source: "volleytimes.com/2026/12/10 (CEV Challenge Cup 1/16 Finals) / voleybolaktuel.com",
+        imageUrl: "https://images.pexels.com/photos/6203540/pexels-photo-6203540.jpeg?auto=compress&cs=tinysrgb&h=350",
+        createdAt: "2026-12-25T15:35:00Z",
+        isNew: true
+    },
+    {
+        id: "B062",
+        category: "basketball",
+        title: "הפועל תל אביב כדורסל | יורוליג – משחק חוץ מול פרטיזן בבלגרד",
+        mission: "Hapoel IBI Tel Aviv EuroLeague Round 27 away game at Partizan Belgrade",
+        background: "הפועל תל אביב מתארחת אצל פרטיזן במחזור ה-27 של היורוליג, ביום שישי 5 בפברואר 2027 ב-21:45 שעון ישראל, בבלגרד ארנה. מועד הטיסה משוער – יום לפני המשחק. שעת ההמראה לא פורסמה – השעה כאן משוערת. חברת התעופה משוערת לפי הסכם החסות לעונת 2026/27, שבו ארקיע היא המטיסה הרשמית של הפועל תל אביב ביורוליג.",
+        route: "LLBG -> LYBE",
+        dest_icao: "LYBE",
+        date: "2027-02-04",
+        time: "09:00",
+        airline: "ארקיע",
+        airlineEstimated: true,
+        aircraft: "",
+        icon: "🏀",
+        source: "euroleaguebasketball.net (official fixtures feed) / en.wikipedia.org 2026–27 KK Partizan season",
+        imageUrl: "https://images.pexels.com/photos/41169638/pexels-photo-41169638.jpeg?auto=compress&cs=tinysrgb&h=350",
+        createdAt: "2026-12-25T15:35:00Z",
+        isNew: true
+    },
+    {
+        id: "S026",
+        category: "sports-other",
+        title: "רמת השרון כדוריד | גביע אירופה – שני משחקים מול גוריצה, קרואטיה",
+        mission: "SGS Ramat Hasharon men's handball to Croatia for both EHF European Cup Last 16 legs vs HRK Gorica",
+        background: "רמת השרון פוגשת את גוריצה הקרואטית בשמינית גמר גביע אירופה לגברים בכדוריד. לפי אתר ה-EHF שני המשחקים ייערכו בווליקה גוריצה, הסמוכה לזאגרב: ב-19 וב-21 בפברואר 2027, שניהם ב-19:00 שעון ישראל. מועד הטיסה משוער – יום לפני המשחק הראשון. שעת ההמראה לא פורסמה – השעה כאן משוערת.",
+        route: "LLBG -> LDZA",
+        dest_icao: "LDZA",
+        date: "2027-02-18",
+        time: "09:00",
+        airline: "טרם פורסם",
+        aircraft: "",
+        icon: "🤾",
+        source: "ehfec.eurohandball.com (Last 16 fixtures) / hrs.hr/2026/12/06/ehf-europski-kup-goricu-ceka-izraelski-predstavnik",
+        imageUrl: "https://images.pexels.com/photos/37097043/pexels-photo-37097043.jpeg?auto=compress&cs=tinysrgb&h=350",
+        createdAt: "2026-12-25T15:35:00Z",
+        isNew: true
+    },
+    {
+        id: "B063",
+        category: "basketball",
+        title: "נבחרת ישראל בכדורסל | מוקדמות המונדיאל – משחק חוץ מול פולין בגדנסק",
+        mission: "Israel men's national basketball team FIBA World Cup 2027 Qualifiers away game at Poland",
+        background: "נבחרת ישראל בכדורסל מתארחת אצל פולין בסיבוב השני של מוקדמות גביע העולם 2027, ביום חמישי 25 בפברואר 2027 ב-21:00 שעון ישראל, בארגו ארנה בגדנסק. מועד הטיסה משוער – יום לפני המשחק, וייתכן שהנבחרת תצא מוקדם יותר. שעת ההמראה לא פורסמה – השעה כאן משוערת. חברת התעופה משוערת לפי הקו הישיר של אל על מנתב\"ג לוורשה בלוח הטיסות של סוף דצמבר, כי לא נמצא קו ישיר לגדנסק.",
+        route: "LLBG -> EPGD",
+        dest_icao: "EPGD",
+        date: "2027-02-24",
+        time: "09:00",
+        airline: "אל על",
+        airlineEstimated: true,
+        aircraft: "",
+        icon: "🏀",
+        source: "sportgdansk.pl/koszkadra-wraca-do-gdanska-sa-juz-bilety-na-polska-izrael / ebilet.pl",
+        imageUrl: "https://images.pexels.com/photos/41169645/pexels-photo-41169645.jpeg?auto=compress&cs=tinysrgb&h=350",
+        createdAt: "2026-12-25T15:35:00Z",
         isNew: true
     }
 ];
